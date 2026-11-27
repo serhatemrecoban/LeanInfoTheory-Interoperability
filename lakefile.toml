@@ -1,0 +1,16 @@
+name = "InteroperabilityExperiments"
+version = "0.1.0"
+defaultTargets = ["InteroperabilityExperiments"]
+fixedToolchain = true
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "LeanInfoTheory"
+git = "https://github.com/serhatemrecoban/LeanInfoTheory"
+rev = "v0.3.0"
+
+[[lean_lib]]
+name = "InteroperabilityExperiments"
+roots = ["GeneralCK.Statement", "RateDistortionInterface", "CourtadeKumar", "RateDistortionBridge", "InteroperabilityExperiments", "Audit"]

@@ -1,0 +1,35 @@
+Mutual-information interoperability experiments — 26 November 2026
+
+Verification on Windows x86_64 with warnings treated as errors.
+Each module was compiled to a fresh .olean, including an import of both bridges.
+Axiom checks passed for all four theorems listed in Audit.lean.
+The exact allowed set is propext, Classical.choice, and Quot.sound.
+
+LeanInfoTheory v0.3.0 — d12af2d34d49ee493f55c8924cebff815b2953be
+mathlib — 0df444a360eaa60ab8c11dca51a86af692955474
+All 77 LeanInfoTheory object files matched the release qualification fingerprint ledger.
+
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling GeneralCK/Statement.lean
+Compiling RateDistortionInterface.lean
+Compiling CourtadeKumar.lean
+Compiling RateDistortionBridge.lean
+Compiling InteroperabilityExperiments.lean
+Compiling Audit.lean
+All six modules compiled from source.
+
+The original Yan et al. proof also compiled through line 1735 with
+the original declaration bodies intact. The downstream AuthorsProof.lean caller
+compiled with warnings as errors and checked the same three kernel axioms.
+On the full v4.28.0 upstream file, Lean 4.33.1 encounters a tactic error
+at line 1760 in the subsequent expected-distortion proof.
+
+SHA-256 of source bytes used in verification:
+698272477382649febc3cd331c9c15f0e036285e1d8180f6107f76b115479342  GeneralCK/Statement.lean
+d2a070c537fea9360c95c5799789ed9646047279553d80efaccf7b12aee5a254  RateDistortionInterface.lean
+5789b7dbd435a2f3bc2ba29f20f945d287b2f94c048061eca26be7c47c23ac6c  CourtadeKumar.lean
+1ddde7cee341d2885866da7b3418b467f6b8a1675e2c33db9a49bc233fb9d0bd  RateDistortionBridge.lean
+8771d6b073715b74242a049f1b19b5308893ccd2ee88d020fe42cc038a35fa56  InteroperabilityExperiments.lean
+8927ba5b1e570c25e9ca83df120fefb4fb64742acc5ddddee8dac91b1e9401b9  Audit.lean
+461e9b4b2e52e4ec65c1a07b72a4ccd31219d60e316d72839e27bcf5f0480bd1  PinnedRateDistortion.lean
+25d6d1708f24e8addaddecfa4af1e2db2f61772c7cde0d2a234a7becef049738  AuthorsProof.lean
